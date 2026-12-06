@@ -132,6 +132,10 @@ Desktop Chrome, Edge, Firefox, and Safari; iPadOS 15+ Safari and Chrome;
 Android Chrome; HarmonyOS browsers. See the compatibility matrix in
 `Design Document.txt` for per-platform details.
 
+## Is this an open-source project, and which license?
+
+Yes. This project is **open source** under the **MIT License**; see [`LICENSE`](LICENSE) for the full text. Copyright holder: `barryho16`.
+
 ---
 
 # 繁體中文
@@ -246,7 +250,3 @@ Android Chrome；HarmonyOS 瀏覽器。各平台細節請見 `Design Document.tx
 ## 這個專案是什麼開源的嗎？
 
 是。本專案是**開源軟體**，採用 **MIT License**；完整條文見 [`LICENSE`](LICENSE)。著作權人：`barryho16`。
-
-## Is this an open-source project, and which license?
-
-Yes. This project is **open source** under the **MIT License**; see [`LICENSE`](LICENSE) for the full text. Copyright holder: `barryho16`.
